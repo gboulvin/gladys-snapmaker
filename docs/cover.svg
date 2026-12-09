@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#0f1b2d"/>
+  <rect x="0" y="420" width="800" height="114" fill="#16263f"/>
+  <!-- printer frame -->
+  <g fill="none" stroke="#2b7bff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="270" y="70" width="260" height="240" rx="18"/>
+    <line x1="290" y1="150" x2="510" y2="150" stroke="#8fb8ff" stroke-width="8"/>
+  </g>
+  <!-- toolhead and nozzle -->
+  <rect x="370" y="125" width="60" height="50" rx="8" fill="#ff7a1a"/>
+  <polygon points="385,175 415,175 400,200" fill="#ffb066"/>
+  <!-- printed object -->
+  <rect x="340" y="262" width="120" height="14" rx="4" fill="#ff7a1a"/>
+  <rect x="352" y="244" width="96" height="14" rx="4" fill="#ff9a4d"/>
+  <rect x="364" y="226" width="72" height="14" rx="4" fill="#ffb066"/>
+  <rect x="290" y="288" width="220" height="10" rx="4" fill="#8fb8ff"/>
+  <text x="400" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="84" font-weight="700" text-anchor="middle" fill="#ffffff">Snapmaker</text>
+  <text x="400" y="470" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#8fb8ff">Gladys Assistant · local</text>
+</svg>

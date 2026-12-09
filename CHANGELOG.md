@@ -13,5 +13,17 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Snapmaker integration, created from the Gladys JavaScript template.
+- Local monitoring of a Snapmaker 2.0 machine through its HTTP API: status, progress, nozzle and bed temperatures, remaining time, file name, enclosure door.
+- Pairing and connection test actions in the Configuration screen.
+- Scene triggers (job started, job finished, filament out), scene actions (refresh, pause, resume) and a dashboard widget.
+- Descriptions and texts in English, French, German and Spanish.
+
+### Changed
+
+- The SDK `@gladysassistant/integration-sdk` is on its latest version (0.16.1).
+
+### Removed
+
+- The demo devices, weather driver and example scene entries of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-snapmaker/commits/main
