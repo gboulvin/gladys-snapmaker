@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-09
+
 ## [1.2.1] - 2026-12-09
 
 ## [1.2.0] - 2026-12-09
@@ -32,7 +34,8 @@ the notes of the version's GitHub Release.
 
 - The demo devices, weather driver and example scene entries of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-snapmaker/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/gboulvin/gladys-snapmaker/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/gboulvin/gladys-snapmaker/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/gboulvin/gladys-snapmaker/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/gboulvin/gladys-snapmaker/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/gboulvin/gladys-snapmaker/releases/tag/v1.1.0
